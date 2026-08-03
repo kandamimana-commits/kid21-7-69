@@ -229,6 +229,54 @@ nav.main a.home{background:#fff0f6;color:var(--pink-deep)}
   .pdf-modal-head{align-items:flex-start;flex-direction:column}
   .pdf-frame{min-height:410px}
 }
+
+/* Premium coloring access */
+.header-promo{display:grid;grid-template-columns:auto auto;align-items:center;gap:3px 9px;padding:6px 7px 6px 11px;border:1.5px solid #ffd1e2;border-radius:16px;background:linear-gradient(135deg,#fff7fb,#fff1f7);box-shadow:0 6px 18px rgba(255,79,139,.14)}
+.promo-tag{font-size:11px;font-weight:800;color:var(--pink-deep);white-space:nowrap}
+.promo-buy{grid-row:1/3;grid-column:2;display:flex;align-items:center;gap:5px;padding:9px 13px;border-radius:12px;background:var(--grad-btn);color:#fff;font-size:12.5px;font-weight:700;line-height:1.2;white-space:nowrap;box-shadow:0 5px 14px rgba(255,79,139,.3);transition:.15s}
+.promo-buy strong{font-family:'Baloo 2';font-size:17px}
+.promo-buy del{font-size:10px;opacity:.78;margin-left:3px}
+.promo-buy:hover{transform:translateY(-1px);box-shadow:0 8px 18px rgba(255,79,139,.4)}
+.promo-limit{font-size:10.5px;color:#78677e;white-space:nowrap}
+.promo-limit b{color:var(--pink-deep);font-family:'Baloo 2';font-size:13px;font-variant-numeric:tabular-nums}
+.header-promo.is-ended .promo-buy{background:#a99faa;box-shadow:none}
+.payment-demo{max-width:520px;width:min(520px,calc(100vw - 24px));max-height:calc(100vh - 24px);padding:0;overflow-y:auto;overflow-x:hidden;text-align:left}
+.pay-demo-head{padding:20px 24px;background:linear-gradient(135deg,#ffedf5,#f2ebff);display:flex;align-items:flex-start;justify-content:space-between;gap:18px}
+.pay-demo-head h3{margin:2px 0 3px;font-size:23px}.pay-demo-head p{margin:0;color:var(--ink-soft);font-size:13px}
+.demo-label{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:20px;background:#fff;color:var(--pink-deep);font-size:11px;font-weight:800}
+.demo-close{width:36px;height:36px;border-radius:11px;background:#fff;color:var(--ink);font-size:18px;flex-shrink:0;box-shadow:0 3px 12px rgba(74,59,82,.12)}
+.pay-demo-body{display:block;padding:24px}
+.qr-panel{text-align:center;background:#fff7fb;border:1.5px solid #ffd8e7;border-radius:18px;padding:17px}
+.fake-qr{width:184px;height:184px;margin:0 auto 12px;border:10px solid #fff;border-radius:8px;box-shadow:0 3px 14px rgba(74,59,82,.12);display:grid;place-items:center;background-color:#fff;background-image:linear-gradient(90deg,#322738 12px,transparent 12px),linear-gradient(#322738 12px,transparent 12px),linear-gradient(90deg,transparent 6px,#322738 6px,#322738 18px,transparent 18px),linear-gradient(transparent 6px,#322738 6px,#322738 18px,transparent 18px);background-size:30px 30px,30px 30px,42px 42px,42px 42px}
+.fake-qr span{background:#fff;border:2px solid var(--pink);border-radius:10px;padding:9px 10px;color:var(--pink-deep);font-size:12px;font-weight:800;line-height:1.25;box-shadow:0 2px 9px rgba(74,59,82,.16)}
+.payment-qr-image{display:block;width:100%;max-width:235px;max-height:330px;object-fit:contain;margin:0 auto 10px;border-radius:12px;background:#fff;box-shadow:0 4px 16px rgba(74,59,82,.14)}
+.qr-full-link{display:inline-block;margin:0 0 10px;color:var(--pink-deep);font-size:12px;font-weight:700;text-decoration:underline}
+.pay-amount{font-family:'Baloo 2';font-size:30px;font-weight:800;color:var(--pink-deep);line-height:1}.pay-account{margin-top:5px;font-size:12px;color:var(--ink-soft)}
+.pay-details h4{font-size:18px;margin:2px 0 12px}.order-summary{display:grid;gap:8px;padding:14px;border-radius:14px;background:#faf8fb;margin-bottom:15px}
+.order-row{display:flex;justify-content:space-between;gap:14px;font-size:13px}.order-row strong{color:var(--ink)}
+.order-row.total{border-top:1px dashed #e1d4df;padding-top:9px;font-size:15px}.order-row.total strong{color:var(--pink-deep);font-size:18px}
+.pay-steps{list-style:none;display:grid;gap:9px;margin:0 0 15px;counter-reset:paystep}.pay-steps li{display:flex;gap:9px;align-items:flex-start;font-size:13px;color:#66566d}
+.pay-steps li::before{counter-increment:paystep;content:counter(paystep);width:22px;height:22px;border-radius:50%;background:#fff0f6;color:var(--pink-deep);font-weight:800;font-size:11px;display:grid;place-items:center;flex-shrink:0}
+.demo-slip{width:100%;display:flex;justify-content:center;align-items:center;gap:7px}.demo-warning{margin-top:10px;padding:9px 11px;border-radius:10px;background:#fff8dc;color:#80671d;font-size:11.5px;line-height:1.45}
+.slip-upload{display:grid;gap:8px;margin-top:12px}.slip-upload-label{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border:1.5px dashed var(--pink-soft);border-radius:13px;background:#fff8fb;color:var(--pink-deep);font-size:13px;font-weight:700;cursor:pointer}
+.slip-upload-label:hover{background:#fff0f6}.slip-upload input{position:absolute;opacity:0;pointer-events:none}.slip-file-name{min-height:18px;text-align:center;color:var(--ink-soft);font-size:11.5px}
+.slip-status{min-height:20px;margin-top:8px;text-align:center;font-size:12px;font-weight:700}.slip-status.wait{color:#9a6b00}.slip-status.bad{color:#c4314a}
+.premium-unlock{margin:0 0 18px;background:linear-gradient(135deg,#fff7fb,#fff);border:1.5px solid #ffd5e6;border-radius:20px;padding:20px;display:grid;grid-template-columns:1fr minmax(320px,.8fr);gap:20px;align-items:center;box-shadow:var(--shadow)}
+.premium-unlock h3{font-size:21px;color:#3c3489;margin:5px 0}
+.premium-unlock p{color:var(--ink-soft);font-size:14px;line-height:1.65}
+.premium-form{display:grid;gap:8px}
+.premium-form label{font-size:13px;font-weight:700;color:#3c3489}
+.premium-row{display:grid;grid-template-columns:1fr auto;gap:8px}
+.premium-row input{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;font:inherit;outline:none}
+.premium-row input:focus{border-color:var(--pink)}
+.premium-status{min-height:20px;font-size:13px;font-weight:700}
+.premium-status.ok{color:#178343}.premium-status.bad{color:#c4314a}
+.premium-card.is-locked .pdf-cover img{filter:saturate(.72)}
+.premium-link.is-disabled{opacity:.48;pointer-events:none;filter:grayscale(.4)}
+.premium-card:not(.is-locked){box-shadow:0 0 0 2px #7ad89d,var(--shadow)}
+@media(max-width:1080px){.header-promo{order:5;width:100%;grid-template-columns:1fr auto}}
+@media(max-width:760px){.premium-unlock{grid-template-columns:1fr}.premium-row{grid-template-columns:1fr}.right{width:100%;justify-content:space-between;align-items:center}.header-promo{width:auto;flex:1}.promo-buy{white-space:normal;text-align:center}.payment-demo{max-height:92vh;overflow-y:auto}.pay-demo-body{grid-template-columns:1fr;padding:18px}.qr-panel{max-width:300px;width:100%;margin:auto}}
+
 </style>
 </head>
 <body>
@@ -260,8 +308,11 @@ nav.main a.home{background:#fff0f6;color:var(--pink-deep)}
         <div class="lang"><span class="flag">🇬🇧</span>English</div>
         <div class="lang"><span class="flag">🇨🇳</span>中文</div>
       </div>
-      <button class="btn btn-ghost">เข้าสู่ระบบ</button>
-      <button class="btn btn-primary">สมัครสมาชิก</button>
+      <div class="header-promo" id="headerPromo">
+        <span class="promo-tag">🔥 โปรโมชั่น · 50 ท่านแรก</span>
+        <button class="promo-buy" type="button" onclick="openPaymentDemo()">สั่งซื้อเพิ่ม 6 หมวด <span><strong>100.-</strong><del>159.-</del></span></button>
+        <span class="promo-limit">เหลือเวลา <b id="promoTimer">30:00</b></span>
+      </div>
     </div>
   </div>
 </header>
@@ -338,8 +389,25 @@ nav.main a.home{background:#fff0f6;color:var(--pink-deep)}
   <section class="pdf-library" id="downloads">
     <div class="sec-head">
       <h2>📚 คลังสื่อการเรียนรู้ PDF</h2>
-      <span class="gal-count">5 ไฟล์ · 4 หมวด · รวม 200 ใบเรียนรู้</span>
+      <span class="gal-count">10 ไฟล์ · เปิดฟรี 4 · พรีเมียม 6 · รวม 500 ใบเรียนรู้</span>
     </div>
+    
+    <div class="premium-unlock" id="premiumUnlock">
+      <div>
+        <div class="pdf-kicker">ชุดระบายสี 3 ภาษา • 10 หมวด</div>
+        <h3>เปิดฟรี 4 ไฟล์ • ซื้อเพิ่ม 6 ไฟล์ เพียง 100 บาท</h3>
+        <p>หลังชำระเงิน ให้ทักเพจแอดมินพร้อมแนบสลิป เมื่อแอดมินตรวจยอดแล้วจะส่งรหัสสำหรับปลดล็อกไฟล์พรีเมียมทั้ง 6 หมวดให้ค่ะ</p>
+      </div>
+      <form class="premium-form" id="premiumForm">
+        <label for="premiumCode">กรอกรหัสที่ได้รับจากแอดมิน</label>
+        <div class="premium-row">
+          <input id="premiumCode" type="password" autocomplete="off" placeholder="กรอกรหัสปลดล็อก 6 หมวด" required>
+          <button class="btn btn-primary" type="submit">ปลดล็อก 6 หมวด</button>
+        </div>
+        <div class="premium-status" id="premiumStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+
     <div class="pdf-grid">
       <article class="pdf-card">
         <div class="pdf-cover"><img src="assets/covers/animals-50.png" alt="หน้าปกชุดสัตว์น่ารัก"></div>
@@ -397,16 +465,86 @@ nav.main a.home{background:#fff0f6;color:var(--pink-deep)}
         </div>
       </article>
 
-      <article class="pdf-card featured">
-        <div class="pdf-cover"><img src="assets/covers/trilingual-coloring-workbook-200.png" alt="หน้าปกสมุดภาพระบายสีเรียนรู้ 3 ภาษา รวม 200 ใบ"></div>
+      <article class="pdf-card premium-card is-locked">
+        <div class="pdf-cover"><img src="assets/covers/fruits-vegetables-50.png" alt="หน้าปกชุดผักและผลไม้"></div>
         <div class="pdf-info">
-          <div class="pdf-kicker">ชุดรวมฉบับสมบูรณ์</div>
-          <h3>สมุดภาพระบายสี เรียนรู้ 3 ภาษา</h3>
-          <p>รวมสัตว์ ตัวเลข ของใช้ในบ้าน และครอบครัวไว้ในไฟล์เดียว พร้อมช่องฝึกคัด</p>
-          <div class="pdf-meta"><span>200 ใบเรียนรู้</span><span>PDF 205 หน้า</span><span>4 หมวด</span><span>ไฟล์เดียวจบ</span></div>
+          <div class="pdf-kicker">หมวดที่ 5 • 🔒 พรีเมียม 1/6</div>
+          <h3>ผักและผลไม้</h3>
+          <p>Fruits & Vegetables • คำศัพท์ 3 ภาษา พร้อมภาพและกิจกรรมระบายสี</p>
+          <div class="pdf-meta"><span>50 ใบเรียนรู้</span><span>PDF 51 หน้า</span><span>A4</span><span>ต้องใช้รหัส</span></div>
           <div class="pdf-actions">
-            <button class="btn btn-ghost" onclick="openPDF('assets/pdf/trilingual-coloring-workbook-200.pdf','สมุดภาพระบายสี เรียนรู้ 3 ภาษา · ชุดรวม 200 ใบ')">👁 เปิดดูชุดรวม</button>
-            <a class="btn pdf-download" href="assets/pdf/trilingual-coloring-workbook-200.pdf" download>⬇️ ดาวน์โหลดชุดรวม</a>
+            <a class="btn btn-ghost" href="assets/covers/fruits-vegetables-50.png" target="_blank" rel="noopener">👁 ดูตัวอย่าง</a>
+            <a class="btn pdf-download premium-link is-disabled" data-href="assets/pdf/fruits-vegetables-50.pdf" aria-disabled="true">🔒 ใส่รหัสก่อน</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-card premium-card is-locked">
+        <div class="pdf-cover"><img src="assets/covers/vehicles-50.png" alt="หน้าปกชุดยานพาหนะ"></div>
+        <div class="pdf-info">
+          <div class="pdf-kicker">หมวดที่ 6 • 🔒 พรีเมียม 2/6</div>
+          <h3>ยานพาหนะ</h3>
+          <p>Vehicles • คำศัพท์ 3 ภาษา พร้อมภาพและกิจกรรมระบายสี</p>
+          <div class="pdf-meta"><span>50 ใบเรียนรู้</span><span>PDF 51 หน้า</span><span>A4</span><span>ต้องใช้รหัส</span></div>
+          <div class="pdf-actions">
+            <a class="btn btn-ghost" href="assets/covers/vehicles-50.png" target="_blank" rel="noopener">👁 ดูตัวอย่าง</a>
+            <a class="btn pdf-download premium-link is-disabled" data-href="assets/pdf/vehicles-50.pdf" aria-disabled="true">🔒 ใส่รหัสก่อน</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-card premium-card is-locked">
+        <div class="pdf-cover"><img src="assets/covers/colors-50.png" alt="หน้าปกชุดสีรอบตัว"></div>
+        <div class="pdf-info">
+          <div class="pdf-kicker">หมวดที่ 7 • 🔒 พรีเมียม 3/6</div>
+          <h3>สีรอบตัว</h3>
+          <p>Colors • คำศัพท์ 3 ภาษา พร้อมภาพและกิจกรรมระบายสี</p>
+          <div class="pdf-meta"><span>50 ใบเรียนรู้</span><span>PDF 51 หน้า</span><span>A4</span><span>ต้องใช้รหัส</span></div>
+          <div class="pdf-actions">
+            <a class="btn btn-ghost" href="assets/covers/colors-50.png" target="_blank" rel="noopener">👁 ดูตัวอย่าง</a>
+            <a class="btn pdf-download premium-link is-disabled" data-href="assets/pdf/colors-50.pdf" aria-disabled="true">🔒 ใส่รหัสก่อน</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-card premium-card is-locked">
+        <div class="pdf-cover"><img src="assets/covers/body-50.png" alt="หน้าปกชุดร่างกาย"></div>
+        <div class="pdf-info">
+          <div class="pdf-kicker">หมวดที่ 8 • 🔒 พรีเมียม 4/6</div>
+          <h3>ร่างกาย</h3>
+          <p>Body • คำศัพท์ 3 ภาษา พร้อมภาพและกิจกรรมระบายสี</p>
+          <div class="pdf-meta"><span>50 ใบเรียนรู้</span><span>PDF 51 หน้า</span><span>A4</span><span>ต้องใช้รหัส</span></div>
+          <div class="pdf-actions">
+            <a class="btn btn-ghost" href="assets/covers/body-50.png" target="_blank" rel="noopener">👁 ดูตัวอย่าง</a>
+            <a class="btn pdf-download premium-link is-disabled" data-href="assets/pdf/body-50.pdf" aria-disabled="true">🔒 ใส่รหัสก่อน</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-card premium-card is-locked">
+        <div class="pdf-cover"><img src="assets/covers/nature-50.png" alt="หน้าปกชุดธรรมชาติ"></div>
+        <div class="pdf-info">
+          <div class="pdf-kicker">หมวดที่ 9 • 🔒 พรีเมียม 5/6</div>
+          <h3>ธรรมชาติ</h3>
+          <p>Nature • คำศัพท์ 3 ภาษา พร้อมภาพและกิจกรรมระบายสี</p>
+          <div class="pdf-meta"><span>50 ใบเรียนรู้</span><span>PDF 51 หน้า</span><span>A4</span><span>ต้องใช้รหัส</span></div>
+          <div class="pdf-actions">
+            <a class="btn btn-ghost" href="assets/covers/nature-50.png" target="_blank" rel="noopener">👁 ดูตัวอย่าง</a>
+            <a class="btn pdf-download premium-link is-disabled" data-href="assets/pdf/nature-50.pdf" aria-disabled="true">🔒 ใส่รหัสก่อน</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pdf-card premium-card is-locked">
+        <div class="pdf-cover"><img src="assets/covers/occupations-50.png" alt="หน้าปกชุดอาชีพ"></div>
+        <div class="pdf-info">
+          <div class="pdf-kicker">หมวดที่ 10 • 🔒 พรีเมียม 6/6</div>
+          <h3>อาชีพ</h3>
+          <p>Occupations • คำศัพท์ 3 ภาษา พร้อมภาพและกิจกรรมระบายสี</p>
+          <div class="pdf-meta"><span>50 ใบเรียนรู้</span><span>PDF 51 หน้า</span><span>A4</span><span>ต้องใช้รหัส</span></div>
+          <div class="pdf-actions">
+            <a class="btn btn-ghost" href="assets/covers/occupations-50.png" target="_blank" rel="noopener">👁 ดูตัวอย่าง</a>
+            <a class="btn pdf-download premium-link is-disabled" data-href="assets/pdf/occupations-50.pdf" aria-disabled="true">🔒 ใส่รหัสก่อน</a>
           </div>
         </div>
       </article>
@@ -486,6 +624,40 @@ nav.main a.home{background:#fff0f6;color:var(--pink-deep)}
       <div class="sub" id="lbSub"></div>
     </div>
     <div class="lb-hint">← → เลื่อนดูใบถัดไป · กด ESC เพื่อปิด</div>
+  </div>
+</div>
+
+
+<div class="modal-ov" id="paymentDemo" onclick="if(event.target===this)closePaymentDemo()">
+  <div class="modal payment-demo" role="dialog" aria-modal="true" aria-labelledby="paymentDemoTitle">
+    <div class="pay-demo-head">
+      <div>
+        <span class="demo-label">✨ ตัวอย่างหน้าชำระเงิน</span>
+        <h3 id="paymentDemoTitle">สั่งซื้อเพิ่ม 6 หมวด</h3>
+        <p>ผักผลไม้ · ยานพาหนะ · สี · ร่างกาย · ธรรมชาติ · อาชีพ</p>
+      </div>
+      <button class="demo-close" type="button" onclick="closePaymentDemo()" aria-label="ปิด">✕</button>
+    </div>
+    <div class="pay-demo-body">
+      <div class="pay-details">
+        <h4>สรุปรายการสั่งซื้อ</h4>
+        <div class="order-summary">
+          <div class="order-row"><span>ชุดระบายสี 3 ภาษา</span><strong>6 หมวด</strong></div>
+          <div class="order-row"><span>รูปแบบไฟล์</span><strong>PDF ดาวน์โหลด</strong></div>
+          <div class="order-row"><span>รหัสคำสั่งซื้อ</span><strong id="demoOrderId">DEMO-0000</strong></div>
+          <div class="order-row total"><span>ยอดชำระทั้งหมด</span><strong>100 บาท</strong></div>
+        </div>
+        <ol class="pay-steps">
+          <li>กดปุ่มด้านล่างเพื่อทักเพจแอดมินและขอ QR ชำระเงิน</li>
+          <li>แอดมินส่ง QR ให้ลูกค้าทางแชต</li>
+          <li>โอนเงิน 100 บาท แล้วส่งสลิปกลับให้แอดมิน</li>
+          <li>แอดมินตรวจยอดแล้วจะแจ้งรหัสปลดล็อกให้ลูกค้า</li>
+          <li>นำรหัสไปกรอกในช่องปลดล็อก 6 หมวดบนหน้าเว็บ</li>
+        </ol>
+        <button class="btn btn-primary demo-slip" type="button" onclick="contactAdminDemo()">💬 ทักเพจแอดมินเพื่อขอ QR และส่งสลิป</button>
+        <div class="demo-warning">เมื่อเปิดเพจแล้ว ให้กด “ส่งข้อความ” เพื่อขอ QR ชำระเงินและส่งสลิปให้แอดมินตรวจสอบ</div>
+      </div>
+    </div>
   </div>
 </div>
 
@@ -574,5 +746,99 @@ function closePDF(){
 document.querySelectorAll('.cat').forEach(c=>c.onclick=()=>{document.querySelectorAll('.cat').forEach(x=>x.classList.remove('active'));c.classList.add('active');});
 document.querySelectorAll('.lang').forEach(l=>l.onclick=()=>{document.querySelectorAll('.lang').forEach(x=>x.classList.remove('active'));l.classList.add('active');});
 </script>
+
+<script>
+function openPaymentDemo(){
+  const modal=document.getElementById('paymentDemo');
+  const order=document.getElementById('demoOrderId');
+  order.textContent='DEMO-'+String(Math.floor(1000+Math.random()*9000));
+  modal.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closePaymentDemo(){
+  document.getElementById('paymentDemo').classList.remove('open');
+  document.body.style.overflow='';
+}
+function contactAdminDemo(){
+  const pageUrl='https://www.facebook.com/tonkiakids168/';
+  const page=window.open(pageUrl,'_blank','noopener,noreferrer');
+  if(!page) window.location.href=pageUrl;
+}
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape' && document.getElementById('paymentDemo')?.classList.contains('open')) closePaymentDemo();
+});
+
+(() => {
+  const accessHash = '48cce9de73daa334801b17b480e8e1f6d3186e4a3ff26d32f99a1fedb05ebf4e';
+  const form = document.getElementById('premiumForm');
+  const input = document.getElementById('premiumCode');
+  const status = document.getElementById('premiumStatus');
+  const cards = [...document.querySelectorAll('.premium-card')];
+  async function sha256(value) {
+    const bytes = new TextEncoder().encode(value);
+    const digest = await crypto.subtle.digest('SHA-256', bytes);
+    return [...new Uint8Array(digest)].map(byte => byte.toString(16).padStart(2,'0')).join('');
+  }
+  function unlock() {
+    cards.forEach(card => {
+      card.classList.remove('is-locked');
+      const link = card.querySelector('.premium-link');
+      link.href = link.dataset.href;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = '📄 เปิด PDF พรีเมียม';
+      link.classList.remove('is-disabled');
+      link.setAttribute('aria-disabled','false');
+    });
+    if(status) {
+      status.textContent = 'ปลดล็อกสำเร็จ เปิดได้ครบทั้ง 6 ไฟล์แล้วค่ะ';
+      status.className = 'premium-status ok';
+    }
+  }
+  try { if(sessionStorage.getItem('premiumColoringUnlocked')==='yes') unlock(); } catch(error) {}
+  form?.addEventListener('submit', async event => {
+    event.preventDefault();
+    try {
+      const hash = await sha256(input.value.trim().toUpperCase());
+      if(hash === accessHash) {
+        unlock();
+        input.value = '';
+        try { sessionStorage.setItem('premiumColoringUnlocked','yes'); } catch(error) {}
+      } else {
+        status.textContent = 'รหัสไม่ถูกต้อง กรุณาตรวจสอบรหัสจากผู้ขาย';
+        status.className = 'premium-status bad';
+        input.select();
+      }
+    } catch(error) {
+      status.textContent = 'กรุณาเปิดเว็บไซต์ผ่าน HTTPS เพื่อใช้ระบบรหัส';
+      status.className = 'premium-status bad';
+    }
+  });
+
+  const timer = document.getElementById('promoTimer');
+  const promo = document.getElementById('headerPromo');
+  if (!timer || !promo) return;
+  const duration = 30 * 60 * 1000;
+  const deadline = Date.now() + duration;
+  function updatePromoTimer() {
+    const remaining = Math.max(0, deadline - Date.now());
+    const totalSeconds = Math.ceil(remaining / 1000);
+    const minutes = Math.floor(totalSeconds / 60);
+    const seconds = totalSeconds % 60;
+    timer.textContent = `${String(minutes).padStart(2,'0')}:${String(seconds).padStart(2,'0')}`;
+    if (remaining <= 0) {
+      promo.classList.add('is-ended');
+      timer.textContent = '00:00';
+      return false;
+    }
+    return true;
+  }
+  updatePromoTimer();
+  const interval = setInterval(() => {
+    if (!updatePromoTimer()) clearInterval(interval);
+  }, 1000);
+})();
+</script>
+
 </body>
 </html>
